@@ -1,0 +1,2 @@
+C:\Users\ugoswami\Desktop\accounting\obj\Debug\net8.0\Accounting.csproj.AssemblyReference.cache
+C:\Users\ugoswami\Desktop\accounting\obj\Debug\net8.0\Accounting.GeneratedMSBuildEditorConfig.editorconfig
